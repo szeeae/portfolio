@@ -1,0 +1,132 @@
+.damma-feature {
+  display: grid;
+  grid-template-columns: minmax(0, 0.9fr) minmax(0, 1.1fr);
+  align-items: center;
+  overflow: hidden;
+  border: 1px solid #d8d7ce;
+  background: #f3f2eb;
+  color: #24251f;
+  margin: 2.5rem 0 4rem;
+  scroll-margin-top: 6rem;
+}
+
+.damma-feature-copy { padding: clamp(1.5rem, 4vw, 4rem); }
+.damma-feature-copy h5 {
+  margin: 0.2em 0;
+  font: 400 clamp(3rem, 7vw, 6.5rem)/1 Georgia, serif;
+}
+.damma-feature-copy p { max-width: 30rem; line-height: 1.65; }
+.damma-feature-copy a {
+  display: inline-block;
+  margin-top: 1.25rem;
+  padding-bottom: 0.2rem;
+  border-bottom: 1px solid currentColor;
+  color: inherit;
+  font-weight: 700;
+  text-decoration: none;
+}
+.damma-feature-copy a:hover { color: #385b74; }
+.damma-feature-image, .case-cover {
+  display: block;
+  aspect-ratio: 16 / 9;
+  background: #242821;
+}
+.damma-feature-image img, .case-cover img, .screen-image img {
+  display: block;
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: top;
+}
+
+.damma-page {
+  margin: 0 auto;
+  max-width: 100rem;
+  padding: 0 clamp(1.25rem, 5vw, 5rem);
+  background: #f8f7f2;
+  color: #24251f;
+  font: 16px/1.65 system-ui, sans-serif;
+}
+.damma-page *, .damma-page *::before, .damma-page *::after { box-sizing: border-box; }
+.damma-page a { color: inherit; text-underline-offset: 0.25em; }
+.damma-page a:hover { color: #385b74; }
+.damma-page a:focus-visible, .damma-feature a:focus-visible {
+  outline: 2px solid #385b74;
+  outline-offset: 4px;
+}
+.case-header, .case-footer {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: space-between;
+  gap: 0.5rem 2rem;
+  padding: 1.3rem 0;
+  border-bottom: 1px solid #d8d7ce;
+  font-size: 0.9rem;
+}
+.case-footer { border-top: 1px solid #d8d7ce; border-bottom: 0; margin-top: 4rem; }
+.case-intro {
+  display: grid;
+  grid-template-columns: minmax(0, 0.8fr) minmax(0, 1.2fr);
+  align-items: center;
+  gap: clamp(1.5rem, 5vw, 5rem);
+  padding: clamp(2rem, 8vw, 7rem) 0;
+}
+.case-type { margin: 0; font-weight: 650; }
+.case-intro h1 {
+  margin: 0.08em 0;
+  font: 400 clamp(4rem, 10vw, 10rem)/0.95 Georgia, serif;
+  letter-spacing: -0.065em;
+}
+.case-description { max-width: 30rem; }
+.case-facts {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.8rem 2rem;
+  margin: 1.5rem 0 0;
+}
+.case-facts dt { color: #53594c; font-size: 0.85rem; }
+.case-facts dd { margin: 0; font-weight: 650; }
+.case-screens { border-top: 1px solid #d8d7ce; padding-top: 2rem; }
+.case-screens h2 { margin: 0; font-size: clamp(1.65rem, 4vw, 2.5rem); }
+.case-screens > p { margin: 0.25rem 0 1rem; }
+.screen-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.5rem;
+  list-style: none;
+  padding: 0;
+  margin: 0 0 2rem;
+}
+.screen-nav a {
+  display: block;
+  padding: 0.5rem 0.8rem;
+  border: 1px solid #d8d7ce;
+  text-decoration: none;
+}
+.screen-grid {
+  display: grid;
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+  gap: 1rem;
+}
+.screen {
+  display: flex;
+  flex-direction: column;
+  border: 1px solid #d8d7ce;
+  background: #fff;
+  scroll-margin-top: 1rem;
+}
+.screen:target { outline: 2px solid #385b74; outline-offset: 2px; }
+.screen-copy { flex: 1; padding: 1rem 1.25rem; }
+.screen-copy h3 { margin: 0; font-size: 1.2rem; }
+.screen-copy p { margin: 0.35rem 0 0; }
+.screen-image {
+  display: block;
+  aspect-ratio: 16 / 10;
+  border-top: 1px solid #d8d7ce;
+  background: #efeee8;
+}
+.screen-image:hover { opacity: 0.87; }
+
+@media (max-width: 700px) {
+  .damma-feature, .case-intro, .screen-grid { grid-template-columns: 1fr; }
+}
