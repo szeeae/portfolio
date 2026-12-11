@@ -1,10 +1,10 @@
 /* /////////////////////////////pc페이지디자인////////////////////////////// */
 header{
     height: 5rem;
-    background-color: rgba(18, 18, 18, 0.62);
+    background-color: rgba(255, 255, 255, 0.62);
     -webkit-backdrop-filter: blur(14px) saturate(120%);
     backdrop-filter: blur(14px) saturate(120%);
-    box-shadow: inset 0 -1px rgba(255, 255, 255, 0.14);
+    box-shadow: inset 0 -1px rgba(18, 18, 18, 0.10);
     position: fixed;
     left: 0;
     top: 0;
@@ -20,7 +20,7 @@ header .innerContent{
 .gnb{
     display: flex;
     text-transform: uppercase;
-    color: #fff;
+    color: var(--main-color);
 }
 .gnb>li{
     margin-right: 3rem;
