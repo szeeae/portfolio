@@ -66,10 +66,6 @@
     .mo{
         display: block;
     }
-    .portfolio-header.mo{
-        inset: 12px 12px auto;
-        padding-left: 15px;
-    }
     .portfolio-header.mo .innerContent{
         grid-template-columns: 1fr auto;
     }
