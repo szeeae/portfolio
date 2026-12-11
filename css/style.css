@@ -1,7 +1,7 @@
 /* /////////////////////////////pc페이지디자인////////////////////////////// */
 .portfolio-header{
     position: fixed;
-    inset: clamp(10px, 1.25vw, 18px) clamp(10px, 1.8vw, 32px) auto;
+    inset: clamp(10px, 1.25vw, 18px) clamp(16px, 4vw, 72px) auto;
     z-index: 1000;
     min-height: 56px;
     padding: 6px clamp(7px, 0.85vw, 12px) 6px clamp(15px, 1.8vw, 28px);
