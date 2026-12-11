@@ -20,7 +20,7 @@ header .innerContent{
 .gnb{
     display: flex;
     text-transform: uppercase;
-    color: var(--main-color);
+    color: #121212;
     text-shadow: 0 0 4px rgba(255, 255, 255, 0.9);
 }
 header .btnMoGnb img{
@@ -61,7 +61,7 @@ header .btnMoGnb img{
     text-align: center;
 }
 .heroDesc mc{
-    color: #85CED1;
+    color: var(--main-color);
 }
 .heroDesc h4{
     font-size: 3.15rem;
@@ -125,7 +125,7 @@ header .btnMoGnb img{
 .pro2 dl>dt{
     width: 12rem;
     margin-bottom: 1.5rem;
-    color: var(--main-color);
+    color: var(--accent-text-color);
     font-weight: var(--font-weight-bold);
 }
 .pro2 dl>dd{
@@ -144,17 +144,17 @@ header .btnMoGnb img{
 .charList>li{
     border: 1px solid var(--main-color);
     background: #fff;
-    color: var(--main-color);
+    color: var(--accent-text-color);
     padding: 0.5rem 1rem;
     margin-right: 0.8rem;
 }
 .charList>li.rev{
     background-color: var(--main-color);
-    color: #fff;
+    color: #121212;
 }
 .pro3 dt{
     margin-bottom: 1.5rem;
-    color: var(--main-color);
+    color: var(--accent-text-color);
     font-weight: var(--font-weight-bold);
 }
 .certList>li{
@@ -173,7 +173,7 @@ header .btnMoGnb img{
 .con3{
     background-color: var(--main-color);
     padding: 3.5rem 0;
-    color:#fff;
+    color: #121212;
 }
 .con3 h5{
     font-weight: var(--font-weight-bold);
@@ -244,6 +244,7 @@ header .btnMoGnb img{
 }
 .btnDown:hover{
     background-color: var(--main-color);
+    color: #121212;
     text-decoration: underline;
 }
 .popupList>li>figure{

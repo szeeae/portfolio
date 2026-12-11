@@ -27,15 +27,16 @@ html{
 }
 .btnCommon:hover{
     background-color: #fff;
-    color: var(--main-color);
+    color: var(--accent-text-color);
 }
 .btnCommon:active{
     background-color: var(--main-color);
-    color: #fff;
+    color: #121212;
     border: 1px solid #000;
 }
 :root{
-    --main-color: #121212;
+    --main-color: #85CED1;
+    --accent-text-color: #31696C;
     --font-size-pc: 20px;
     --font-size-tab: 18px;
     --font-size-mobile: 14px;
@@ -47,7 +48,7 @@ thin{
     font-weight: var(--font-weight-thin);
 }
 mc{
-    color: var(--main-color);
+    color: var(--accent-text-color);
 }
 /* bold{
     font-weight: var(--font-weoght-bold);
