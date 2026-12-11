@@ -55,9 +55,7 @@ header .innerContent{
     text-align: center;
 }
 .heroDesc mc{
-    color: inherit;
-    text-decoration: underline;
-    text-underline-offset: 0.15em;
+    color: #85CED1;
 }
 .heroDesc h4{
     font-size: 3.15rem;
