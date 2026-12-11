@@ -54,6 +54,11 @@ header .innerContent{
     align-items: center;
     text-align: center;
 }
+.heroDesc mc{
+    color: inherit;
+    text-decoration: underline;
+    text-underline-offset: 0.15em;
+}
 .heroDesc h4{
     font-size: 3.15rem;
 }
@@ -234,7 +239,8 @@ header .innerContent{
     border-radius: 2rem;
 }
 .btnDown:hover{
-    color: var(--main-color);
+    background-color: var(--main-color);
+    text-decoration: underline;
 }
 .popupList>li>figure{
     line-height: 0;

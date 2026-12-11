@@ -26,15 +26,16 @@ html{
     border: 1px solid #000;
 }
 .btnCommon:hover{
-    color: var(--main-color)
+    background-color: #fff;
+    color: var(--main-color);
 }
 .btnCommon:active{
     background-color: var(--main-color);
-    color: #000;
+    color: #fff;
     border: 1px solid #000;
 }
 :root{
-    --main-color: #3c8582;
+    --main-color: #121212;
     --font-size-pc: 20px;
     --font-size-tab: 18px;
     --font-size-mobile: 14px;
