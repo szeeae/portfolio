@@ -6,8 +6,8 @@
     <title>송지혜의 포트폴리오</title>
     <link rel="stylesheet" href="./css/reset.css">
     <link rel="stylesheet" href="./css/common.css?v=aqua-accent">
-    <link rel="stylesheet" href="./css/style.css?v=aqua-accent">
-    <link rel="stylesheet" href="./css/media.css">
+    <link rel="stylesheet" href="./css/style.css?v=floating-nav">
+    <link rel="stylesheet" href="./css/media.css?v=floating-nav">
     <link rel="stylesheet" href="./css/animation.css">
     <link rel="stylesheet" as="style" crossorigin href="https://cdn.jsdelivr.net/gh/orioncactus/pretendard@v1.3.9/dist/web/static/pretendard.min.css" />
     <script src="./js/common.js"></script>
@@ -21,7 +21,7 @@
     <link rel="icon" href="./img/favicon.png" type="image/png">
     <link rel="stylesheet" href="./damma/project.css">
 </head>
-<body>
+<body id="top">
     <nav class="mo">
         <div class="innerContent">
             <div class="moTop">
@@ -61,20 +61,24 @@
             </ul>
         </div>
     </nav>
-    <header class="mo">
+    <header class="portfolio-header mo">
         <div class="innerContent">
-            <a href="#" class="btnMoGnb"><img src="./img/menu.svg?v=white-glass" alt="모바일주메뉴버튼"></a>
+            <a class="header-name" href="#top" aria-label="송지혜 포트폴리오 처음으로">Jihye Song<span aria-hidden="true">.</span></a>
+            <a href="#" class="btnMoGnb">Menu <img src="./img/menu.svg?v=white-glass" alt=""></a>
         </div>
     </header>
-    <header class="pc">
+    <header class="portfolio-header pc">
         <div class="innerContent">
-            <ul class="gnb">
-                <li><a href="#con1">about me</a></li>
-                <li><a href="#con4">popups</a></li>
-                <li><a href="#con5">banners</a></li>
-                <li><a href="#con6">projects</a></li>
-                <li><a href="#con7">contact</a></li>
-            </ul>
+            <a class="header-name" href="#top" aria-label="송지혜 포트폴리오 처음으로">Jihye Song<span aria-hidden="true">.</span></a>
+            <nav aria-label="포트폴리오 메뉴">
+                <ul class="gnb">
+                    <li><a href="#con1">About</a></li>
+                    <li><a href="#con4">Popups</a></li>
+                    <li><a href="#con5">Banners</a></li>
+                    <li><a href="#con6">Projects</a></li>
+                </ul>
+            </nav>
+            <a class="header-contact" href="#con7">Contact <span aria-hidden="true">↗</span></a>
         </div>
     </header>
     <div class="hero">

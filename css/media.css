@@ -63,15 +63,15 @@
     header.pc{
         display: none;
     }
-    .btnMoGnb{
-        height: 1.64rem;
-        width: 1.64rem;
-    }
     .mo{
         display: block;
     }
-    header.mo .innerContent{
-        justify-content: flex-end;
+    .portfolio-header.mo{
+        inset: 12px 12px auto;
+        padding-left: 15px;
+    }
+    .portfolio-header.mo .innerContent{
+        grid-template-columns: 1fr auto;
     }
     nav.mo{
         transition: all 0.6s ease 0s;
