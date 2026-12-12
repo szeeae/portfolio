@@ -34,7 +34,7 @@
     display: flex;
     gap: clamp(16px, 2.6vw, 38px);
     font-size: 14px;
-    font-weight: 600;
+    font-weight: 400;
 }
 .gnb a{
     display: block;
@@ -56,7 +56,7 @@
     font-weight: 700;
 }
 .header-contact{
-    padding-inline: 20px;
+    padding-inline: 24px;
     background: #000;
     color: #fff;
     font-weight: 500;
