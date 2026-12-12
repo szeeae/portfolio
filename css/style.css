@@ -56,6 +56,7 @@
     font-weight: 700;
 }
 .header-contact{
+    padding-inline: 20px;
     background: #000;
     color: #fff;
     font-weight: 500;
