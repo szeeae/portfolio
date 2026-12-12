@@ -40,7 +40,29 @@
     display: block;
     padding-block: 10px;
 }
-.gnb a:hover{ color: var(--accent-text-color); }
+.gnb a:is(:hover, :focus-visible){ color: var(--accent-text-color); }
+.nav-roll{
+    display: flex;
+    overflow: hidden;
+}
+.nav-roll-letter{
+    display: block;
+    position: relative;
+    transition: transform 340ms cubic-bezier(0.22, 1, 0.36, 1);
+    transition-delay: var(--roll-delay);
+}
+.nav-roll-letter::after{
+    content: attr(data-letter);
+    position: absolute;
+    top: 100%;
+    left: 0;
+}
+@media (prefers-reduced-motion: no-preference){
+    .gnb a:focus-visible .nav-roll-letter{ transform: translateY(-100%); }
+    @media (hover: hover){
+        .gnb a:hover .nav-roll-letter{ transform: translateY(-100%); }
+    }
+}
 .header-contact, .portfolio-header .btnMoGnb{
     justify-self: end;
     display: inline-flex;

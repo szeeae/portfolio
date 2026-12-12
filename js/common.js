@@ -1,4 +1,23 @@
 window.onload = function(){
+    document.querySelectorAll(".gnb a").forEach(function(link){
+        const label = link.textContent.trim()
+        const text = document.createElement("span")
+        text.className = "nav-roll"
+        text.setAttribute("aria-hidden", "true")
+
+        Array.from(label).forEach(function(character, index){
+            const letter = document.createElement("span")
+            letter.className = "nav-roll-letter"
+            letter.textContent = character
+            letter.dataset.letter = character
+            letter.style.setProperty("--roll-delay", (index * 18) + "ms")
+            text.append(letter)
+        })
+
+        link.setAttribute("aria-label", label)
+        link.replaceChildren(text)
+    })
+
     document.querySelector(".btnMoGnb").addEventListener("click",function(e){
         e.preventDefault()
         document.querySelector("nav.mo").classList.add("on")
