@@ -50,6 +50,36 @@ window.onload = function(){
         previousScroll = currentScroll
     }, { passive: true })
 
+    const topRevealZone = 28
+    let pointerRevealed = false
+
+    function setPointerReveal(isRevealed){
+        if (pointerRevealed === isRevealed) return
+        pointerRevealed = isRevealed
+        headers.forEach(function(header){
+            header.classList.toggle("is-pointer-revealed", isRevealed)
+        })
+    }
+
+    document.addEventListener("pointermove", function(event){
+        if (event.pointerType !== "mouse") return
+
+        if (event.clientY <= topRevealZone){
+            setPointerReveal(true)
+        } else if (pointerRevealed && !Array.from(headers).some(function(header){
+            return header.offsetHeight > 0 && event.clientY <= header.offsetTop + header.offsetHeight
+        })){
+            setPointerReveal(false)
+        }
+    }, { passive: true })
+
+    document.documentElement.addEventListener("pointerleave", function(){
+        setPointerReveal(false)
+    })
+    window.addEventListener("blur", function(){
+        setPointerReveal(false)
+    })
+
     let flag = false
     window.addEventListener("scroll",function(){
         flag = setAnimationToTag(flag)
