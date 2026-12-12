@@ -55,7 +55,11 @@
     font-size: 14px;
     font-weight: 700;
 }
-.header-contact:hover, .portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
+.header-contact{
+    background: #000;
+    color: #fff;
+}
+.portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
 .portfolio-header a:focus-visible{
     outline: 2px solid var(--accent-text-color);
     outline-offset: 3px;
