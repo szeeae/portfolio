@@ -58,6 +58,7 @@
 .header-contact{
     background: #000;
     color: #fff;
+    font-weight: 500;
 }
 .portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
 .portfolio-header a:focus-visible{
