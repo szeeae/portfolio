@@ -50,7 +50,6 @@ window.onload = function(){
         previousScroll = currentScroll
     }, { passive: true })
 
-    const topRevealZone = 28
     let pointerRevealed = false
 
     function setPointerReveal(isRevealed){
@@ -64,13 +63,15 @@ window.onload = function(){
     document.addEventListener("pointermove", function(event){
         if (event.pointerType !== "mouse") return
 
-        if (event.clientY <= topRevealZone){
-            setPointerReveal(true)
-        } else if (pointerRevealed && !Array.from(headers).some(function(header){
-            return header.offsetHeight > 0 && event.clientY <= header.offsetTop + header.offsetHeight
-        })){
-            setPointerReveal(false)
-        }
+        const overHeaderArea = Array.from(headers).some(function(header){
+            // Layout offsets stay in place while the header slides out of view.
+            return header.offsetHeight > 0 &&
+                event.clientX >= header.offsetLeft &&
+                event.clientX <= header.offsetLeft + header.offsetWidth &&
+                event.clientY >= 0 &&
+                event.clientY <= header.offsetTop + header.offsetHeight
+        })
+        setPointerReveal(overHeaderArea)
     }, { passive: true })
 
     document.documentElement.addEventListener("pointerleave", function(){
