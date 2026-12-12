@@ -3,8 +3,8 @@
     position: fixed;
     inset: clamp(10px, 1.25vw, 18px) clamp(16px, 4vw, 72px) auto;
     z-index: 1000;
-    min-height: 56px;
-    padding: 6px clamp(7px, 0.85vw, 12px) 6px clamp(15px, 1.8vw, 28px);
+    min-height: clamp(64px, 6vw, 72px);
+    padding: clamp(7px, 0.7vw, 8px) clamp(9px, 1vw, 14px) clamp(7px, 0.7vw, 8px) clamp(17px, 2vw, 32px);
     box-sizing: border-box;
     color: #121212;
     background: rgba(246, 253, 252, 0.72);
@@ -19,12 +19,12 @@
     grid-template-columns: 1fr auto 1fr;
     align-items: center;
     width: 100%;
-    min-height: 42px;
+    min-height: clamp(48px, 4.6vw, 54px);
     gap: 16px;
 }
 .header-name{
     justify-self: start;
-    font-size: 19px;
+    font-size: clamp(22px, 2vw, 25px);
     font-weight: 700;
     letter-spacing: -0.11em;
     white-space: nowrap;
@@ -33,7 +33,7 @@
 .gnb{
     display: flex;
     gap: clamp(16px, 2.6vw, 38px);
-    font-size: 14px;
+    font-size: clamp(15px, 1.4vw, 17px);
     font-weight: 400;
 }
 .gnb a{
@@ -47,16 +47,16 @@
     align-items: center;
     justify-content: center;
     gap: 8px;
-    min-height: 42px;
-    padding-inline: 14px;
+    min-height: clamp(48px, 4.6vw, 54px);
+    padding-inline: 17px;
     border-radius: 999px;
     background: var(--main-color);
     color: #121212;
-    font-size: 14px;
+    font-size: clamp(15px, 1.4vw, 17px);
     font-weight: 700;
 }
 .header-contact{
-    padding-inline: 24px;
+    padding-inline: 28px;
     background: #000;
     color: #fff;
     font-weight: 500;
@@ -66,8 +66,8 @@
     outline: 2px solid var(--accent-text-color);
     outline-offset: 3px;
 }
-.portfolio-header .btnMoGnb img{ width: 15px; }
-#con1, #con4, #con5, #con6, #con7{ scroll-margin-top: 88px; }
+.portfolio-header .btnMoGnb img{ width: 18px; }
+#con1, #con4, #con5, #con6, #con7{ scroll-margin-top: 106px; }
 .hero{
     height: 100vh;
     position: relative;
