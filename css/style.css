@@ -82,6 +82,39 @@
     color: #fff;
     font-weight: 500;
 }
+.resume-motion{
+    --arrow-space: calc(1em + 8px);
+    position: relative;
+    display: block;
+    padding-inline-end: var(--arrow-space);
+}
+.resume-label, .resume-arrow{ display: block; }
+.resume-arrow{
+    position: absolute;
+    inset-block-start: 0;
+    width: 1em;
+    text-align: center;
+}
+.resume-arrow-left{
+    inset-inline-start: 0;
+    opacity: 0;
+    transform: translateX(-5px);
+}
+.resume-arrow-right{ inset-inline-end: 0; }
+.header-contact:is(:hover, :focus-visible) .resume-label{ transform: translateX(var(--arrow-space)); }
+.header-contact:is(:hover, :focus-visible) .resume-arrow-left{
+    opacity: 1;
+    transform: translateX(0);
+}
+.header-contact:is(:hover, :focus-visible) .resume-arrow-right{
+    opacity: 0;
+    transform: translateX(5px);
+}
+@media (prefers-reduced-motion: no-preference){
+    .resume-label, .resume-arrow{
+        transition: transform 380ms cubic-bezier(0.34, 0.7, 0.28, 1), opacity 220ms ease;
+    }
+}
 .portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
 .portfolio-header a:focus-visible{
     outline: 2px solid var(--accent-text-color);
