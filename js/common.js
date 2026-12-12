@@ -35,6 +35,21 @@ window.onload = function(){
         })
     }
 
+    const headers = document.querySelectorAll(".portfolio-header")
+    let previousScroll = Math.max(0, window.scrollY)
+
+    window.addEventListener("scroll", function(){
+        const currentScroll = Math.max(0, window.scrollY)
+        const delta = currentScroll - previousScroll
+        if (currentScroll > 72 && Math.abs(delta) < 8) return
+
+        const hideHeader = currentScroll > 72 && delta > 0
+        headers.forEach(function(header){
+            header.classList.toggle("is-scroll-hidden", hideHeader)
+        })
+        previousScroll = currentScroll
+    }, { passive: true })
+
     let flag = false
     window.addEventListener("scroll",function(){
         flag = setAnimationToTag(flag)
