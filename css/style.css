@@ -87,6 +87,7 @@
     position: relative;
     display: block;
     padding-inline-end: var(--arrow-space);
+    clip-path: inset(-4px 0);
 }
 .resume-label, .resume-arrow{ display: block; }
 .resume-arrow{
@@ -111,8 +112,18 @@
     transform: translateX(10px);
 }
 @media (prefers-reduced-motion: no-preference){
-    .resume-label, .resume-arrow{
-        transition: transform 240ms cubic-bezier(0.22, 0.75, 0.25, 1), opacity 170ms ease-out;
+    .resume-label{
+        transition: transform 240ms cubic-bezier(0.22, 0.75, 0.25, 1);
+    }
+    .resume-arrow{
+        transition: transform 150ms cubic-bezier(0.22, 0.75, 0.25, 1), opacity 105ms ease-out;
+    }
+    .resume-arrow-right,
+    .header-contact:is(:hover, :focus-visible) .resume-arrow-left{
+        transition-delay: 110ms;
+    }
+    .header-contact:is(:hover, :focus-visible) .resume-arrow-right{
+        transition-delay: 0ms;
     }
 }
 .portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
