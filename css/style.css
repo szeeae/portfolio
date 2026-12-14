@@ -1,5 +1,6 @@
 /* /////////////////////////////pc페이지디자인////////////////////////////// */
 .portfolio-header{
+    --header-label-size: clamp(15px, 1.4vw, 17px);
     position: fixed;
     inset: clamp(10px, 1.25vw, 18px) clamp(16px, 4vw, 72px) auto;
     z-index: 1000;
@@ -48,7 +49,7 @@
 .gnb{
     display: flex;
     gap: clamp(24px, 3.2vw, 48px);
-    font-size: clamp(15px, 1.4vw, 17px);
+    font-size: var(--header-label-size);
     font-weight: 400;
 }
 .gnb a{
@@ -88,7 +89,7 @@
     border-radius: 999px;
     background: var(--main-color);
     color: #121212;
-    font-size: clamp(15px, 1.4vw, 17px);
+    font-size: var(--header-label-size);
     font-weight: 700;
 }
 .header-contact{
