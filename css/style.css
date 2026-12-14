@@ -8,9 +8,9 @@
     padding-block: var(--header-button-inset);
     padding-inline: calc(clamp(17px, 2vw, 32px) - 3px) var(--header-button-inset);
     box-sizing: border-box;
-    color: #121212;
-    background: rgba(246, 253, 252, 0.72);
-    border: 1px solid rgba(255, 255, 255, 0.72);
+    color: #fff;
+    background: rgba(18, 18, 18, 0.72);
+    border: 1px solid rgba(255, 255, 255, 0.24);
     border-radius: 999px;
     box-shadow: 0 9px 32px rgba(18, 18, 18, 0.12);
     -webkit-backdrop-filter: blur(12px) saturate(125%);
@@ -86,15 +86,13 @@
     min-height: clamp(48px, 4.6vw, 54px);
     padding-inline: 17px;
     border-radius: 999px;
-    background: var(--main-color);
-    color: #121212;
+    background: #fff;
+    color: #000;
     font-size: var(--header-label-size);
     font-weight: 700;
 }
 .header-contact{
     padding-inline: 28px;
-    background: #000;
-    color: #fff;
     font-weight: 500;
 }
 .resume-motion{
@@ -141,9 +139,9 @@
         transition-delay: 0ms;
     }
 }
-.portfolio-header .btnMoGnb:hover{ background: #a5dfe0; }
+.portfolio-header .btnMoGnb:hover{ background: #eee; }
 .portfolio-header a:focus-visible{
-    outline: 2px solid var(--accent-text-color);
+    outline: 2px solid #fff;
     outline-offset: 3px;
 }
 .portfolio-header .btnMoGnb img{ width: 18px; }
