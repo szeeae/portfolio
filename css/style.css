@@ -162,9 +162,8 @@
     /* 기준영역의 왼쪽 위에 붙이기 */
     left: 0;
     top: 0;
-    background-color: rgba(255, 255, 255, 0.8);
-    color: #121212;
-    text-shadow: 0 0 8px rgba(255, 255, 255, 0.8);
+    background-color: rgba(0, 0, 0, 0.603);
+    color: #fff;
 }
 .heroDesc .innerContent{
     height: 100%;
@@ -176,7 +175,7 @@
     text-align: center;
 }
 .heroDesc mc{
-    color: var(--accent-text-color);
+    color: var(--main-color);
 }
 .heroDesc h4{
     font-size: 3.15rem;
