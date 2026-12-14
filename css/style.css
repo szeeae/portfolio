@@ -5,9 +5,9 @@
     inset: clamp(10px, 1.25vw, 18px) clamp(16px, 4vw, 72px) auto;
     z-index: 1000;
     min-height: clamp(64px, 6vw, 72px);
-    --header-padding: clamp(17px, 2vw, 32px);
-    padding-block: var(--header-padding);
-    padding-inline: var(--header-padding) clamp(9px, 1vw, 14px);
+    --header-button-inset: clamp(9px, 1vw, 14px);
+    padding-block: var(--header-button-inset);
+    padding-inline: clamp(17px, 2vw, 32px) var(--header-button-inset);
     box-sizing: border-box;
     color: #121212;
     background: rgba(246, 253, 252, 0.72);
@@ -148,7 +148,7 @@
     outline-offset: 3px;
 }
 .portfolio-header .btnMoGnb img{ width: 18px; }
-#con1, #con4, #con5, #con6, #con7{ scroll-margin-top: clamp(110px, 9vw, 154px); }
+#con1, #con4, #con5, #con6, #con7{ scroll-margin-top: clamp(96px, 8vw, 116px); }
 .hero{
     height: 100vh;
     position: relative;
