@@ -9,7 +9,7 @@
     padding-inline: calc(clamp(17px, 2vw, 32px) - 3px) var(--header-button-inset);
     box-sizing: border-box;
     color: #fff;
-    background: rgba(18, 18, 18, 0.72);
+    background: transparent;
     border: 1px solid rgba(255, 255, 255, 0.24);
     border-radius: 999px;
     box-shadow: 0 9px 32px rgba(18, 18, 18, 0.12);
@@ -162,6 +162,7 @@
     /* 기준영역의 왼쪽 위에 붙이기 */
     left: 0;
     top: 0;
+    background-color: rgba(0, 0, 0, 0.603);
     color: #fff;
 }
 .heroDesc .innerContent{
