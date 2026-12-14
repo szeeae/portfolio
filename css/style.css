@@ -48,7 +48,7 @@
 .gnb{
     display: flex;
     gap: clamp(24px, 3.2vw, 48px);
-    font-size: var(--header-label-size);
+    font-size: calc(var(--header-label-size) + 2px);
     font-weight: 400;
 }
 .gnb a{
