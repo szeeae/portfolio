@@ -162,7 +162,6 @@
     /* 기준영역의 왼쪽 위에 붙이기 */
     left: 0;
     top: 0;
-    background-color: rgba(0, 0, 0, 0.603);
     color: #fff;
 }
 .heroDesc .innerContent{
