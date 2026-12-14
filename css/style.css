@@ -4,10 +4,9 @@
     position: fixed;
     inset: clamp(10px, 1.25vw, 18px) clamp(16px, 4vw, 72px) auto;
     z-index: 1000;
-    min-height: clamp(64px, 6vw, 72px);
-    --header-button-inset: calc(clamp(9px, 1vw, 14px) - 1px);
+    --header-button-inset: calc(clamp(9px, 1vw, 14px) - 3px);
     padding-block: var(--header-button-inset);
-    padding-inline: calc(clamp(17px, 2vw, 32px) - 1px) var(--header-button-inset);
+    padding-inline: calc(clamp(17px, 2vw, 32px) - 3px) var(--header-button-inset);
     box-sizing: border-box;
     color: #121212;
     background: rgba(246, 253, 252, 0.72);
