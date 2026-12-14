@@ -175,7 +175,7 @@
     text-align: center;
 }
 .heroDesc mc{
-    color: var(--main-color);
+    color: #ebebeb;
 }
 .heroDesc h4{
     font-size: 3.15rem;
